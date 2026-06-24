@@ -17,7 +17,7 @@
   "main": "index.js",
   "repository": {
     "type": "git",
-    "url": "git://github.com/peter-vilja/gulp-clean.git"
+    "url": "git+https://github.com/peter-vilja/gulp-clean.git"
   },
   "scripts": {
     "test": "mocha test.js"
